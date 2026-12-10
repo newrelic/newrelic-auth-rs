@@ -12,13 +12,6 @@ or by e-mailing [open-source@newrelic.com](mailto:open-source@newrelic.com).
 For any licenses that require the disclosure of source code, the source code
 can be found at <https://github.com/newrelic/newrelic-auth-rs>.
 
-## android_system_properties <https://crates.io/crates/android_system_properties>
-
-Distributed under the following license(s):
-
-* MIT
-* Apache-2.0
-
 ## anstream <https://crates.io/crates/anstream>
 
 Distributed under the following license(s):
@@ -120,13 +113,6 @@ Distributed under the following license(s):
 * Apache-2.0
 
 ## cfg-if <https://crates.io/crates/cfg-if>
-
-Distributed under the following license(s):
-
-* MIT
-* Apache-2.0
-
-## chrono <https://crates.io/crates/chrono>
 
 Distributed under the following license(s):
 
@@ -388,20 +374,6 @@ Distributed under the following license(s):
 
 * MIT
 
-## iana-time-zone <https://crates.io/crates/iana-time-zone>
-
-Distributed under the following license(s):
-
-* MIT
-* Apache-2.0
-
-## iana-time-zone-haiku <https://crates.io/crates/iana-time-zone-haiku>
-
-Distributed under the following license(s):
-
-* MIT
-* Apache-2.0
-
 ## icu_collections <https://crates.io/crates/icu_collections>
 
 Distributed under the following license(s):
@@ -485,6 +457,20 @@ Distributed under the following license(s):
 
 * MIT
 * Apache-2.0
+
+## jiff <https://crates.io/crates/jiff>
+
+Distributed under the following license(s):
+
+* Unlicense
+* MIT
+
+## jiff-core <https://crates.io/crates/jiff-core>
+
+Distributed under the following license(s):
+
+* Unlicense
+* MIT
 
 ## jni <https://crates.io/crates/jni>
 
@@ -670,6 +656,20 @@ Distributed under the following license(s):
 * MIT
 * Apache-2.0
 
+## portable-atomic <https://crates.io/crates/portable-atomic>
+
+Distributed under the following license(s):
+
+* Apache-2.0
+* MIT
+
+## portable-atomic-util <https://crates.io/crates/portable-atomic-util>
+
+Distributed under the following license(s):
+
+* Apache-2.0
+* MIT
+
 ## potential_utf <https://crates.io/crates/potential_utf>
 
 Distributed under the following license(s):
@@ -704,6 +704,13 @@ Distributed under the following license(s):
 * MIT
 * Apache-2.0
 * LGPL-2.1-or-later
+
+## rand_core <https://crates.io/crates/rand_core>
+
+Distributed under the following license(s):
+
+* MIT
+* Apache-2.0
 
 ## rcgen <https://crates.io/crates/rcgen>
 
@@ -1132,6 +1139,13 @@ Distributed under the following license(s):
 * Apache-2.0
 * MIT
 
+## utf_types <https://crates.io/crates/utf_types>
+
+Distributed under the following license(s):
+
+* Apache-2.0
+* MIT
+
 ## uuid <https://crates.io/crates/uuid>
 
 Distributed under the following license(s):
@@ -1214,27 +1228,6 @@ Distributed under the following license(s):
 
 * Unlicense
 * MIT
-
-## windows-core <https://crates.io/crates/windows-core>
-
-Distributed under the following license(s):
-
-* MIT
-* Apache-2.0
-
-## windows-implement <https://crates.io/crates/windows-implement>
-
-Distributed under the following license(s):
-
-* MIT
-* Apache-2.0
-
-## windows-interface <https://crates.io/crates/windows-interface>
-
-Distributed under the following license(s):
-
-* MIT
-* Apache-2.0
 
 ## windows-link <https://crates.io/crates/windows-link>
 
