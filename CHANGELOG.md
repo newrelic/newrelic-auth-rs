@@ -8,6 +8,25 @@ New changes are added as change files in `.changelog/`, not here: the release mo
 
 ## Unreleased
 
+## v0.7.1 - 2026-12-10
+
+### 🐞 Bug fixes
+- Replaced the unmaintained chrono with jiff. `Token::new` now takes a `jiff::Timestamp` instead of `chrono::DateTime<Utc>`, and fractional seconds in the serialized `expires_at` no longer keep trailing zeros.
+
+### ⛓️ Dependencies
+- Updated rust crate uuid to v1.29.3
+- Updated alpine/kubectl to v1.37.3
+- Updated rust to v1.100.1
+- Updated rust crate jsonwebtoken to v12
+- Updated rust crate clap to v4.6.10
+- Updated rust crate rstest to v0.29.1
+- Updated rust crate jiff to v1.1.1
+- Updated rust crate sha2 to v0.11.3
+- Updated rust crate http to v1.6.0
+- Updated rust crate rcgen to v0.14.12
+- Updated rust crate serde_json to v1.0.157
+- Updated rust crate serde to v1.0.230
+
 ## v0.7.0 - 2026-10-22
 
 ### 🚀 Enhancements
