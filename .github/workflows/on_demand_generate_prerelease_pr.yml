@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   prerelease:
-    uses: newrelic/newrelic-agent-control/.github/workflows/shared_create_prerelease_pr.yml@dd182cdddfcbc609786b9b0b44d533096597e64d
+    uses: newrelic/newrelic-agent-control/.github/workflows/shared_create_prerelease_pr.yml@4533d0fe770750f8b3007a8fc0c5e1c9b0663ebb
     secrets:
       app_id: ${{ secrets.AGENT_CONTROL_APP_ID }}
       app_private_key: ${{ secrets.AGENT_CONTROL_APP_PKEY }}
