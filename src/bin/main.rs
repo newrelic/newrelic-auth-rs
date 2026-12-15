@@ -15,7 +15,7 @@ use nr_auth::system_identity::iam_client::http::{HttpIAMClient, IAMAuthCredentia
 use std::error::Error;
 
 #[derive(Parser, Debug)]
-#[command(name = "newrelic-auth-cli")]
+#[command(name = "newrelic-auth-cli", version)]
 struct Cli {
     #[command(subcommand)]
     command: Commands,

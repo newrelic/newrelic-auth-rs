@@ -1,0 +1,2 @@
+type: enhancement
+message: Added a `--version` flag to print the CLI version.
