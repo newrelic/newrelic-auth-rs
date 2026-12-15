@@ -8,6 +8,16 @@ New changes are added as change files in `.changelog/`, not here: the release mo
 
 ## Unreleased
 
+## v0.8.0 - 2026-12-15
+
+### 🚀 Enhancements
+- Added a `--version` flag to print the CLI version.
+
+### ⛓️ Dependencies
+- Updated rust crate tokio to v1.54.2
+- Updated alpine/kubectl to v1.37.4
+- Updated tokio-tracing monorepo
+
 ## v0.7.1 - 2026-12-10
 
 ### 🐞 Bug fixes
